@@ -8,7 +8,7 @@ if (form) {
     const username = document.getElementById("username").value;
     const password = document.getElementById("password").value;
 
-    if (username === "Neil97" && password === "@Kate467") {
+    if (username === "Biancabail" && password === "Legend90") {
       localStorage.setItem("isLoggedIn", "true");
       localStorage.setItem("username", username);
 
