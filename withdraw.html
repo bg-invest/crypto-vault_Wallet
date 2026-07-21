@@ -82,7 +82,7 @@
             setTimeout(() => {
               loading.style.display = 'none';
               button.disabled = false;
-              alert('Please clear the required withdrawal fee before your withdrawal request can be processed.');
+              alert('Insufficient withdrawal balance.');
             }, 5000);
           });
         }
@@ -90,6 +90,6 @@
         setupWithdrawButton('wallet-withdraw-btn', 'wallet-loading');
         setupWithdrawButton('bank-withdraw-btn', 'bank-loading');
       </script>
-      <script src="chat.js"></script>
+      <!-- <script src="chat.js"></script> -->
 </body>
 </html>
